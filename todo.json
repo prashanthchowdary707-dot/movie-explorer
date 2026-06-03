@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "title": "learn js",
+      "id": "U4gA1fGkUxY"
+    },
+    {
+      "title": "react",
+      "id": "2oz11SxFq_s"
+    },
+    {
+      "title": "learn html",
+      "id": "FqUMuL2LMhU"
+    },
+    {
+      "title": "react",
+      "id": "skQ8uo6hm2s"
+    },
+    {
+      "title": "learn js",
+      "id": "M6VIITKKTog"
+    },
+    {
+      "title": "html",
+      "id": "n-EiBZx1ElQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

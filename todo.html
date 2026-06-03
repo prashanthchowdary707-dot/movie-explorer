@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Todo App</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+    <h1>Todo App</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+
+    <button id="mainBtn" onclick="addTask()">
+        Add Task
+    </button>
+
+    <br><br>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search task"
+        onkeyup="debounceSearch()"
+    >
+
+    <br><br>
+
+    <div id="container"></div>
+
+    <script src="todo.js"></script>
+
+</body>
+
+</html>

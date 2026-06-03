@@ -1,0 +1,81 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahul",
+      "email": "rahul@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "name": "Nethra",
+      "email": "Nethra@gmail.com",
+      "password": "1234"
+    },
+    {
+      "name": "prashanth",
+      "email": "prashanthchowdary@gmail.com",
+      "password": "prashh",
+      "id": "j6XbYk6vc3Q"
+    },
+    {
+      "name": "rizwan",
+      "email": "rizwan@gmail.com",
+      "password": "1234",
+      "id": "IAV83NUfU8g"
+    },
+    {
+      "name": "nikhil",
+      "email": "nik@gmail.com",
+      "password": "123456",
+      "id": "sCEOktOrXNI"
+    }
+  ],
+  "products": [
+    {
+      "title": "samsung s26 ultra",
+      "price": "135000",
+      "category": "mobile",
+      "image": "https://th.bing.com/th/id/OIP.GiWEDHiCA3qWWfavSLqIaQHaEK?w=310&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "id": "mNAC7yrNNzM"
+    },
+    {
+      "title": "earpods",
+      "price": "5000",
+      "category": "electronic",
+      "image": "https://th.bing.com/th/id/OIP.uYflOSYDTeR61jwcFy1I_QHaHa?w=175&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "id": "IjZQnKpLrs8"
+    },
+    {
+      "title": "televison",
+      "price": "50000",
+      "category": "electronics",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6470/6470245cv12d.jpg",
+      "id": "7oKR8vzCZLI"
+    }
+  ],
+  "cart": [
+    {
+      "id": "ddtMzWdrYIg",
+      "title": "Nike Shoes",
+      "price": 5000,
+      "category": "fashion",
+      "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/a6b9a18d-f7db-4ea0-b5d4-6e95135406c0/air-max-90-shoes-kRsBnD.png"
+    },
+    {
+      "id": "eFpawfdtzpc",
+      "title": "Nike Shoes",
+      "price": 5000,
+      "category": "fashion",
+      "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/a6b9a18d-f7db-4ea0-b5d4-6e95135406c0/air-max-90-shoes-kRsBnD.png"
+    },
+    {
+      "id": "raVP7iCJzck",
+      "title": "Nike Shoes",
+      "price": 5000,
+      "category": "fashion",
+      "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/a6b9a18d-f7db-4ea0-b5d4-6e95135406c0/air-max-90-shoes-kRsBnD.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
